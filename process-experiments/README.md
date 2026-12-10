@@ -1,1 +1,1 @@
-When the Advisory Board approves process experiments, the documentation will live here and be mirrored to w3.org.
+**Status**: The Advisory Board and Process Community Group are working on a revision of the Process Document that enables the Advisory Board to conduct process experiments. This area of the Advisory Board's public repository is being developed to document those experiments and their lifecycle, and to make clear the status of each experiment.
